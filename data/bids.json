@@ -1,14 +1,14 @@
 {
- "checked": "2026-11-30T02:30:19Z",
- "updated": "2026-11-30T02:30:19Z",
+ "checked": "2026-11-30T02:40:11Z",
+ "updated": "2026-11-30T02:40:11Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-29T20:30:19",
+ "quote_time": "2026-11-29T20:40:11",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.6275,
-   "change": -0.0025,
+   "price": 4.63,
+   "change": 0.0,
    "time": null
   },
   "@C7Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.6925,
-   "change": 0.03,
+   "price": 12.6975,
+   "change": 0.035,
    "time": null
   },
   "@S7X": {
@@ -69,7 +69,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.84,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -113,7 +113,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.84,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 2 days, 6:27:17.674675 ago",
-  "board nexus-denisonia: priced 2 days, 6:27:17.724153 ago",
-  "board chsherman-glenwood: priced 2 days, 6:27:17.794009 ago",
-  "board farmerscooperative-mccooljunction: priced 2 days, 6:27:17.849791 ago",
-  "board premiercooperative1-dewey: priced 5:23:51.904635 ago",
+  "board adm-hoopestonil: priced 2 days, 6:37:09.916353 ago",
+  "board nexus-denisonia: priced 2 days, 6:37:10.007409 ago",
+  "board chsherman-glenwood: priced 2 days, 6:37:10.114051 ago",
+  "board farmerscooperative-mccooljunction: priced 2 days, 6:37:10.209937 ago",
+  "board premiercooperative1-dewey: priced 5:33:44.330723 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -178,13 +178,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.6925,
-   "change": 0.03,
+   "price": 12.6975,
+   "change": 0.035,
    "time": null
   },
   "@C7H": {
-   "price": 4.6275,
-   "change": -0.0025,
+   "price": 4.63,
+   "change": 0.0,
    "time": null
   }
  }
