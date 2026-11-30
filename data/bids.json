@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-30T18:30:13Z",
- "updated": "2026-11-30T18:30:13Z",
+ "checked": "2026-11-30T18:40:12Z",
+ "updated": "2026-11-30T18:40:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-30T12:30:13",
+ "quote_time": "2026-11-30T12:40:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -12,8 +12,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.855,
-   "change": -0.055,
+   "price": 4.8525,
+   "change": -0.0575,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.625,
-   "change": -0.0375,
+   "price": 12.62,
+   "change": -0.0425,
    "time": null
   },
   "@S7X": {
-   "price": 12.035,
-   "change": -0.02,
+   "price": 12.0275,
+   "change": -0.0275,
    "time": null
   },
   "@S8X": {
@@ -37,9 +37,9 @@
    "time": null
   },
   "@C6Z": {
-   "price": 4.4125,
-   "change": -0.055,
-   "time": "2026-11-30T12:16:23"
+   "price": 4.4075,
+   "change": -0.06,
+   "time": "2026-11-30T12:31:26"
   }
  },
  "dtn": {
@@ -55,7 +55,7 @@
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.21,
+    "cash": 4.2,
     "basis": -0.65
    },
    {
@@ -69,14 +69,14 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.78,
+    "cash": 11.77,
     "basis": -0.85
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.19,
+    "cash": 11.18,
     "basis": -0.85
    },
    {
@@ -99,7 +99,7 @@
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.21,
+    "cash": 4.2,
     "basis": -0.65
    },
    {
@@ -113,14 +113,14 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.78,
+    "cash": 11.77,
     "basis": -0.85
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.19,
+    "cash": 11.18,
     "basis": -0.85
    },
    {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 4:48:42.654756 ago",
-  "board nexus-denisonia: priced 4:48:42.757829 ago",
-  "board chsherman-glenwood: priced 4:48:42.850666 ago",
-  "board farmerscooperative-mccooljunction: priced 4:48:42.923967 ago",
-  "board premiercooperative1-dewey: priced 4:48:43.015947 ago",
+  "board adm-hoopestonil: priced 4:58:42.328680 ago",
+  "board nexus-denisonia: priced 4:58:42.440848 ago",
+  "board chsherman-glenwood: priced 4:58:42.547039 ago",
+  "board farmerscooperative-mccooljunction: priced 4:58:42.687206 ago",
+  "board premiercooperative1-dewey: priced 4:58:42.781627 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -158,8 +158,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.855,
-   "change": -0.055,
+   "price": 4.8525,
+   "change": -0.0575,
    "time": null
   },
   "@C8Z": {
@@ -168,8 +168,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 12.035,
-   "change": -0.02,
+   "price": 12.0275,
+   "change": -0.0275,
    "time": null
   },
   "@S8X": {
@@ -178,8 +178,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.625,
-   "change": -0.0375,
+   "price": 12.62,
+   "change": -0.0425,
    "time": null
   },
   "@C7H": {
