@@ -1,14 +1,14 @@
 {
- "checked": "2026-11-30T06:40:11Z",
- "updated": "2026-11-30T06:40:11Z",
+ "checked": "2026-11-30T06:50:13Z",
+ "updated": "2026-11-30T06:50:13Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-30T00:40:11",
+ "quote_time": "2026-11-30T00:50:13",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.63,
-   "change": 0.0,
+   "price": 4.6275,
+   "change": -0.0025,
    "time": null
   },
   "@C7Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7125,
-   "change": 0.05,
+   "price": 12.7025,
+   "change": 0.04,
    "time": null
   },
   "@S7X": {
@@ -69,7 +69,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -113,7 +113,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 4:00:16.738686 ago",
-  "board nexus-denisonia: priced 4:00:16.847845 ago",
-  "board chsherman-glenwood: priced 4:00:16.947742 ago",
-  "board farmerscooperative-mccooljunction: priced 4:00:17.050817 ago",
-  "board premiercooperative1-dewey: priced 4:00:17.157558 ago",
+  "board adm-hoopestonil: priced 4:10:18.326506 ago",
+  "board nexus-denisonia: priced 4:10:18.421163 ago",
+  "board chsherman-glenwood: priced 4:10:18.523362 ago",
+  "board farmerscooperative-mccooljunction: priced 4:10:18.619096 ago",
+  "board premiercooperative1-dewey: priced 4:10:18.716489 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -178,13 +178,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7125,
-   "change": 0.05,
+   "price": 12.7025,
+   "change": 0.04,
    "time": null
   },
   "@C7H": {
-   "price": 4.63,
-   "change": 0.0,
+   "price": 4.6275,
+   "change": -0.0025,
    "time": null
   }
  }
