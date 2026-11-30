@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-30T23:14:22Z",
+ "checked": "2026-11-30T23:21:06Z",
  "updated": "2026-11-30T19:50:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-30T17:14:22",
+ "quote_time": "2026-11-30T17:21:06",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 9:32:51.965646 ago",
-  "board nexus-denisonia: priced 9:32:52.068622 ago",
-  "board chsherman-glenwood: priced 9:32:52.186886 ago",
-  "board farmerscooperative-mccooljunction: priced 9:32:52.288030 ago",
-  "board premiercooperative1-dewey: priced 9:32:52.425868 ago",
+  "board adm-hoopestonil: priced 9:39:37.126262 ago",
+  "board nexus-denisonia: priced 9:39:37.231017 ago",
+  "board chsherman-glenwood: priced 9:39:37.348743 ago",
+  "board farmerscooperative-mccooljunction: priced 9:39:37.477288 ago",
+  "board premiercooperative1-dewey: priced 9:39:37.790205 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
