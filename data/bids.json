@@ -1,14 +1,14 @@
 {
- "checked": "2026-11-30T03:20:12Z",
- "updated": "2026-11-30T03:20:12Z",
+ "checked": "2026-11-30T03:30:14Z",
+ "updated": "2026-11-30T03:30:14Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-29T21:20:12",
+ "quote_time": "2026-11-29T21:30:14",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.63,
-   "change": 0.0,
+   "price": 4.6275,
+   "change": -0.0025,
    "time": null
   },
   "@C7Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7125,
-   "change": 0.05,
+   "price": 12.7175,
+   "change": 0.055,
    "time": null
   },
   "@S7X": {
@@ -69,7 +69,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.87,
     "basis": -0.85
    },
    {
@@ -113,7 +113,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.87,
     "basis": -0.85
    },
    {
@@ -134,7 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board @C6Z: only 1 board(s) agree",
+  "board adm-hoopestonil: priced 0:50:19.857514 ago",
+  "board nexus-denisonia: priced 0:50:20.048667 ago",
+  "board chsherman-glenwood: priced 0:50:20.193849 ago",
+  "board farmerscooperative-mccooljunction: priced 0:50:20.511010 ago",
+  "board premiercooperative1-dewey: priced 0:50:20.631393 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -174,13 +178,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7125,
-   "change": 0.05,
+   "price": 12.7175,
+   "change": 0.055,
    "time": null
   },
   "@C7H": {
-   "price": 4.63,
-   "change": 0.0,
+   "price": 4.6275,
+   "change": -0.0025,
    "time": null
   }
  }
