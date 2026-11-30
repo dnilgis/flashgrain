@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-30T12:10:26Z",
- "updated": "2026-11-30T12:10:26Z",
+ "checked": "2026-11-30T12:20:19Z",
+ "updated": "2026-11-30T12:20:19Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-30T06:10:26",
+ "quote_time": "2026-11-30T06:20:19",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.665,
-   "change": 0.0025,
+   "price": 12.6675,
+   "change": 0.005,
    "time": null
   },
   "@S7X": {
-   "price": 12.04,
-   "change": -0.015,
+   "price": 12.0425,
+   "change": -0.0125,
    "time": null
   },
   "@S8X": {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 9:30:30.871315 ago",
-  "board nexus-denisonia: priced 9:30:31.040931 ago",
-  "board chsherman-glenwood: priced 9:30:31.191301 ago",
-  "board farmerscooperative-mccooljunction: priced 9:30:31.346045 ago",
-  "board premiercooperative1-dewey: priced 9:30:31.485463 ago",
+  "board adm-hoopestonil: priced 9:40:23.464842 ago",
+  "board nexus-denisonia: priced 9:40:23.628338 ago",
+  "board chsherman-glenwood: priced 9:40:23.830325 ago",
+  "board farmerscooperative-mccooljunction: priced 9:40:23.954429 ago",
+  "board premiercooperative1-dewey: priced 9:40:24.100855 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -168,8 +168,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 12.04,
-   "change": -0.015,
+   "price": 12.0425,
+   "change": -0.0125,
    "time": null
   },
   "@S8X": {
@@ -178,8 +178,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.665,
-   "change": 0.0025,
+   "price": 12.6675,
+   "change": 0.005,
    "time": null
   },
   "@C7H": {
