@@ -1,8 +1,8 @@
 {
- "checked": "2026-11-30T06:00:17Z",
- "updated": "2026-11-30T06:00:17Z",
+ "checked": "2026-11-30T06:10:12Z",
+ "updated": "2026-11-30T06:10:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-11-30T00:00:17",
+ "quote_time": "2026-11-30T00:10:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.705,
-   "change": 0.0425,
+   "price": 12.7025,
+   "change": 0.04,
    "time": null
   },
   "@S7X": {
@@ -37,9 +37,9 @@
    "time": null
   },
   "@C6Z": {
-   "price": 4.4675,
-   "change": 0.07,
-   "time": "2026-11-29T23:01:18"
+   "price": 4.48,
+   "change": 0.0125,
+   "time": "2026-11-30T00:01:29"
   }
  },
  "dtn": {
@@ -69,7 +69,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -113,7 +113,7 @@
     "label": "Nov",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.85
    },
    {
@@ -134,11 +134,11 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 3:20:22.854249 ago",
-  "board nexus-denisonia: priced 3:20:22.975366 ago",
-  "board chsherman-glenwood: priced 3:20:23.262916 ago",
-  "board farmerscooperative-mccooljunction: priced 3:20:23.377730 ago",
-  "board premiercooperative1-dewey: priced 3:20:23.479156 ago",
+  "board adm-hoopestonil: priced 3:30:16.414589 ago",
+  "board nexus-denisonia: priced 3:30:16.495776 ago",
+  "board chsherman-glenwood: priced 3:30:16.631035 ago",
+  "board farmerscooperative-mccooljunction: priced 3:30:16.734901 ago",
+  "board premiercooperative1-dewey: priced 3:30:16.897387 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -178,8 +178,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.705,
-   "change": 0.0425,
+   "price": 12.7025,
+   "change": 0.04,
    "time": null
   },
   "@C7H": {
