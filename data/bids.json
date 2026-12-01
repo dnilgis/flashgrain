@@ -1,29 +1,29 @@
 {
- "checked": "2026-12-01T12:40:14Z",
- "updated": "2026-12-01T12:40:14Z",
+ "checked": "2026-12-01T12:50:12Z",
+ "updated": "2026-12-01T12:50:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-01T06:40:14",
+ "quote_time": "2026-12-01T06:50:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.5925,
-   "change": 0.025,
+   "price": 4.595,
+   "change": 0.0275,
    "time": null
   },
   "@C7Z": {
-   "price": 4.88,
-   "change": 0.0225,
+   "price": 4.8825,
+   "change": 0.025,
    "time": null
   },
   "@C8Z": {
-   "price": 4.9725,
-   "change": 0.0025,
+   "price": 4.9875,
+   "change": 0.0175,
    "time": null
   },
   "@S7F": {
-   "price": 12.64,
-   "change": 0.03,
+   "price": 12.6425,
+   "change": 0.0325,
    "time": null
   },
   "@S7X": {
@@ -48,7 +48,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.89,
+    "cash": 3.9,
     "basis": -0.7
    },
    {
@@ -62,7 +62,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.27,
+    "cash": 4.29,
     "basis": -0.7
    },
    {
@@ -92,7 +92,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.89,
+    "cash": 3.9,
     "basis": -0.7
    },
    {
@@ -106,7 +106,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.27,
+    "cash": 4.29,
     "basis": -0.7
    },
    {
@@ -153,13 +153,13 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.88,
-   "change": 0.0225,
+   "price": 4.8825,
+   "change": 0.025,
    "time": null
   },
   "@C8Z": {
-   "price": 4.9725,
-   "change": 0.0025,
+   "price": 4.9875,
+   "change": 0.0175,
    "time": null
   },
   "@S7X": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.64,
-   "change": 0.03,
+   "price": 12.6425,
+   "change": 0.0325,
    "time": null
   },
   "@C7H": {
-   "price": 4.5925,
-   "change": 0.025,
+   "price": 4.595,
+   "change": 0.0275,
    "time": null
   }
  }
