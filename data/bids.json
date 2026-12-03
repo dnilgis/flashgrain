@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-03T10:00:26Z",
- "updated": "2026-12-03T10:00:26Z",
+ "checked": "2026-12-03T10:10:21Z",
+ "updated": "2026-12-03T10:10:21Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-03T04:00:26",
+ "quote_time": "2026-12-03T04:10:21",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.6325,
-   "change": -0.015,
+   "price": 4.63,
+   "change": -0.0175,
    "time": null
   },
   "@C7Z": {
-   "price": 4.9175,
-   "change": -0.0175,
+   "price": 4.92,
+   "change": -0.015,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7225,
-   "change": -0.01,
+   "price": 12.725,
+   "change": -0.0075,
    "time": null
   },
   "@S7X": {
-   "price": 12.105,
-   "change": -0.005,
+   "price": 12.11,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
@@ -39,7 +39,7 @@
   "@C6Z": {
    "price": 4.5175,
    "change": 0.0275,
-   "time": "2026-12-03T03:01:17"
+   "time": "2026-12-03T04:01:28"
   }
  },
  "dtn": {
@@ -69,7 +69,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.87,
+    "cash": 11.88,
     "basis": -0.85
    },
    {
@@ -113,7 +113,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.87,
+    "cash": 11.88,
     "basis": -0.85
    },
    {
@@ -153,8 +153,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.9175,
-   "change": -0.0175,
+   "price": 4.92,
+   "change": -0.015,
    "time": null
   },
   "@C8Z": {
@@ -163,8 +163,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 12.105,
-   "change": -0.005,
+   "price": 12.11,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7225,
-   "change": -0.01,
+   "price": 12.725,
+   "change": -0.0075,
    "time": null
   },
   "@C7H": {
-   "price": 4.6325,
-   "change": -0.015,
+   "price": 4.63,
+   "change": -0.0175,
    "time": null
   }
  }
