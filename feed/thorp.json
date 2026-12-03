@@ -1,16 +1,22 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2026-12-03T01:05:07.180Z",
- "observed": "2026-12-03T01:05:02Z",
- "pricedAt": "2026-12-03T01:05:02Z",
+ "generated": "2026-12-03T01:10:18.125Z",
+ "observed": "2026-12-03T01:10:13Z",
+ "pricedAt": "2026-12-03T01:10:13Z",
  "status": "ok",
  "terms": {
   "note": "Flash Grain's own posted cash bids and basis, as shown on flshgrn.com. No exchange-licensed futures prices are included. Bids are indications, not offers, and change without notice. Call the elevator to confirm before hauling.",
   "contact": "office@flashgrain.com"
  },
  "location": "Thorp",
- "count": 4,
+ "count": 5,
  "bids": [
+  {
+   "commodity": "Corn",
+   "delivery": "Fall 26",
+   "basis": -0.6,
+   "cashPrice": 3.89
+  },
   {
    "commodity": "Corn",
    "delivery": "Fall 27",
