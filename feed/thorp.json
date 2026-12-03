@@ -1,8 +1,8 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2026-12-03T17:11:14.514Z",
- "observed": "2026-12-03T17:11:08Z",
- "pricedAt": "2026-12-03T17:11:08Z",
+ "generated": "2026-12-03T17:20:35.819Z",
+ "observed": "2026-12-03T17:20:25Z",
+ "pricedAt": "2026-12-03T17:20:25Z",
  "status": "ok",
  "terms": {
   "note": "Flash Grain's own posted cash bids and basis, as shown on flshgrn.com. No exchange-licensed futures prices are included. Bids are indications, not offers, and change without notice. Call the elevator to confirm before hauling.",
@@ -15,7 +15,7 @@
    "commodity": "Corn",
    "delivery": "Fall 26",
    "basis": -0.6,
-   "cashPrice": 3.89
+   "cashPrice": 3.9
   },
   {
    "commodity": "Corn",
@@ -27,13 +27,13 @@
    "commodity": "Corn",
    "delivery": "Fall 28",
    "basis": -0.7,
-   "cashPrice": 4.33
+   "cashPrice": 4.35
   },
   {
    "commodity": "Soybeans",
    "delivery": "Fall 27",
    "basis": -0.85,
-   "cashPrice": 11.24
+   "cashPrice": 11.23
   },
   {
    "commodity": "Soybeans",
