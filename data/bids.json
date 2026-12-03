@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-03T19:13:55Z",
- "updated": "2026-12-03T19:13:55Z",
+ "checked": "2026-12-03T19:20:15Z",
+ "updated": "2026-12-03T19:20:15Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-03T13:13:55",
+ "quote_time": "2026-12-03T13:20:15",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -12,23 +12,23 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.9225,
-   "change": -0.0125,
+   "price": 4.92,
+   "change": -0.015,
    "time": null
   },
   "@C8Z": {
-   "price": 5.0325,
-   "change": -0.025,
+   "price": 5.035,
+   "change": -0.0225,
    "time": null
   },
   "@S7F": {
-   "price": 12.6225,
-   "change": -0.11,
+   "price": 12.62,
+   "change": -0.1125,
    "time": null
   },
   "@S7X": {
-   "price": 12.065,
-   "change": -0.045,
+   "price": 12.0675,
+   "change": -0.0425,
    "time": null
   },
   "@S8X": {
@@ -37,9 +37,9 @@
    "time": null
   },
   "@C6Z": {
-   "price": 4.5,
-   "change": 0.01,
-   "time": "2026-12-03T13:01:24"
+   "price": 4.4975,
+   "change": 0.0075,
+   "time": "2026-12-03T13:17:35"
   }
  },
  "dtn": {
@@ -62,7 +62,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.33,
+    "cash": 4.34,
     "basis": -0.7
    },
    {
@@ -106,7 +106,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.33,
+    "cash": 4.34,
     "basis": -0.7
    },
    {
@@ -153,18 +153,18 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.9225,
-   "change": -0.0125,
+   "price": 4.92,
+   "change": -0.015,
    "time": null
   },
   "@C8Z": {
-   "price": 5.0325,
-   "change": -0.025,
+   "price": 5.035,
+   "change": -0.0225,
    "time": null
   },
   "@S7X": {
-   "price": 12.065,
-   "change": -0.045,
+   "price": 12.0675,
+   "change": -0.0425,
    "time": null
   },
   "@S8X": {
@@ -173,8 +173,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.6225,
-   "change": -0.11,
+   "price": 12.62,
+   "change": -0.1125,
    "time": null
   },
   "@C7H": {
