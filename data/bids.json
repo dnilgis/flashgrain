@@ -1,45 +1,45 @@
 {
- "checked": "2026-12-04T10:00:17Z",
- "updated": "2026-12-04T10:00:17Z",
+ "checked": "2026-12-04T10:10:11Z",
+ "updated": "2026-12-04T10:10:11Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-04T04:00:17",
+ "quote_time": "2026-12-04T04:10:11",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.6075,
-   "change": -0.0425,
+   "price": 4.615,
+   "change": -0.035,
    "time": null
   },
   "@C7Z": {
-   "price": 4.8875,
-   "change": -0.0375,
+   "price": 4.8925,
+   "change": -0.0325,
    "time": null
   },
   "@C8Z": {
-   "price": 5.005,
-   "change": -0.0375,
+   "price": 5.0075,
+   "change": -0.035,
    "time": null
   },
   "@S7F": {
-   "price": 12.525,
-   "change": -0.095,
+   "price": 12.5175,
+   "change": -0.1025,
    "time": null
   },
   "@S7X": {
-   "price": 11.9775,
-   "change": -0.09,
+   "price": 11.975,
+   "change": -0.0925,
    "time": null
   },
   "@S8X": {
-   "price": 11.8,
-   "change": -0.0125,
+   "price": 11.725,
+   "change": -0.0875,
    "time": null
   },
   "@C6Z": {
    "price": 4.5,
    "change": 0.01,
-   "time": "2026-12-04T03:01:07"
+   "time": "2026-12-04T04:01:26"
   }
  },
  "dtn": {
@@ -48,7 +48,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.91,
+    "cash": 3.92,
     "basis": -0.7
    },
    {
@@ -69,7 +69,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.68,
+    "cash": 11.67,
     "basis": -0.85
    },
    {
@@ -83,7 +83,7 @@
     "label": "Fall 28",
     "commodity": "Soybeans",
     "symbol": "@S8X",
-    "cash": 10.85,
+    "cash": 10.78,
     "basis": -0.95
    }
   ],
@@ -92,7 +92,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.91,
+    "cash": 3.92,
     "basis": -0.7
    },
    {
@@ -113,7 +113,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.68,
+    "cash": 11.67,
     "basis": -0.85
    },
    {
@@ -127,7 +127,7 @@
     "label": "Fall 28",
     "commodity": "Soybeans",
     "symbol": "@S8X",
-    "cash": 10.85,
+    "cash": 10.78,
     "basis": -0.95
    }
   ]
@@ -153,33 +153,33 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.8875,
-   "change": -0.0375,
+   "price": 4.8925,
+   "change": -0.0325,
    "time": null
   },
   "@C8Z": {
-   "price": 5.005,
-   "change": -0.0375,
+   "price": 5.0075,
+   "change": -0.035,
    "time": null
   },
   "@S7X": {
-   "price": 11.9775,
-   "change": -0.09,
+   "price": 11.975,
+   "change": -0.0925,
    "time": null
   },
   "@S8X": {
-   "price": 11.8,
-   "change": -0.0125,
+   "price": 11.725,
+   "change": -0.0875,
    "time": null
   },
   "@S7F": {
-   "price": 12.525,
-   "change": -0.095,
+   "price": 12.5175,
+   "change": -0.1025,
    "time": null
   },
   "@C7H": {
-   "price": 4.6075,
-   "change": -0.0425,
+   "price": 4.615,
+   "change": -0.035,
    "time": null
   }
  }
