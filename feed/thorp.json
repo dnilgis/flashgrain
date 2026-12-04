@@ -1,8 +1,8 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2026-12-04T16:51:39.579Z",
- "observed": "2026-12-04T16:51:31Z",
- "pricedAt": "2026-12-04T16:51:31Z",
+ "generated": "2026-12-04T17:00:22.695Z",
+ "observed": "2026-12-04T17:00:17Z",
+ "pricedAt": "2026-12-04T17:00:17Z",
  "status": "ok",
  "terms": {
   "note": "Flash Grain's own posted cash bids and basis, as shown on flshgrn.com. No exchange-licensed futures prices are included. Bids are indications, not offers, and change without notice. Call the elevator to confirm before hauling.",
@@ -33,7 +33,7 @@
    "commodity": "Soybeans",
    "delivery": "Fall 27",
    "basis": -0.85,
-   "cashPrice": 11.13
+   "cashPrice": 11.14
   },
   {
    "commodity": "Soybeans",
