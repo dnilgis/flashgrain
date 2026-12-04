@@ -1,40 +1,45 @@
 {
- "checked": "2026-12-04T01:00:26Z",
- "updated": "2026-12-04T01:00:26Z",
+ "checked": "2026-12-04T01:10:30Z",
+ "updated": "2026-12-04T01:10:30Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-03T19:00:26",
+ "quote_time": "2026-12-03T19:10:30",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.65,
-   "change": 0.0025,
+   "price": 4.645,
+   "change": -0.005,
    "time": null
   },
   "@C7Z": {
    "price": 4.925,
-   "change": -0.01,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
-   "price": 5.0425,
-   "change": -0.015,
+   "price": 5.03,
+   "change": -0.0125,
    "time": null
   },
   "@S7F": {
    "price": 12.62,
-   "change": -0.1125,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 12.0675,
-   "change": -0.0425,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.8125,
-   "change": -0.0375,
+   "change": 0.0,
    "time": null
+  },
+  "@C6Z": {
+   "price": 4.5,
+   "change": 0.01,
+   "time": "2026-12-03T19:01:27"
   }
  },
  "dtn": {
@@ -57,7 +62,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.34,
+    "cash": 4.33,
     "basis": -0.7
    },
    {
@@ -101,7 +106,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.34,
+    "cash": 4.33,
     "basis": -0.7
    },
    {
@@ -127,16 +132,15 @@
    }
   ]
  },
+ "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 4:19:50.137643 ago",
-  "board nexus-denisonia: priced 5:19:56.260135 ago",
-  "board chsherman-glenwood: priced 5:09:57.391701 ago",
-  "board farmerscooperative-mccooljunction: priced 1:54:31.552026 ago",
-  "board premiercooperative1-dewey: priced 1:54:31.690512 ago",
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 5:14:09.883193 old"
+  "board nexus-denisonia: priced 5:30:00.823855 ago",
+  "board farmerscooperative-mccooljunction: priced 2:04:36.111042 ago",
+  "board premiercooperative1-dewey: priced 2:04:36.236673 ago",
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
+  "@C6Z": "agsist",
   "@C7H": "dtn",
   "@C7Z": "dtn",
   "@C8Z": "dtn",
@@ -144,7 +148,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "dtn",
+ "futures_source": "mixed",
  "dtn_futures": {
   "@C6Z": {
    "price": 4.34,
@@ -153,32 +157,32 @@
   },
   "@C7Z": {
    "price": 4.925,
-   "change": -0.01,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
-   "price": 5.0425,
-   "change": -0.015,
+   "price": 5.03,
+   "change": -0.0125,
    "time": null
   },
   "@S7X": {
    "price": 12.0675,
-   "change": -0.0425,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.8125,
-   "change": -0.0375,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.62,
-   "change": -0.1125,
+   "change": 0.0,
    "time": null
   },
   "@C7H": {
-   "price": 4.65,
-   "change": 0.0025,
+   "price": 4.645,
+   "change": -0.005,
    "time": null
   }
  }
