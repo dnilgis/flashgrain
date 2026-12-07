@@ -1,40 +1,45 @@
 {
- "checked": "2026-12-07T01:00:19Z",
- "updated": "2026-12-07T01:00:19Z",
+ "checked": "2026-12-07T01:10:55Z",
+ "updated": "2026-12-07T01:10:55Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-06T19:00:19",
+ "quote_time": "2026-12-06T19:10:55",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
    "price": 4.6025,
-   "change": -0.0475,
+   "change": 0.0,
    "time": null
   },
   "@C7Z": {
    "price": 4.8875,
-   "change": -0.0375,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 5.0075,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.58,
-   "change": -0.04,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.9825,
-   "change": -0.085,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.7225,
-   "change": -0.09,
+   "change": 0.0,
    "time": null
+  },
+  "@C6Z": {
+   "price": 4.445,
+   "change": -0.055,
+   "time": "2026-12-06T19:01:44"
   }
  },
  "dtn": {
@@ -127,14 +132,13 @@
    }
   ]
  },
+ "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 2 days, 5:29:28.118163 ago",
-  "board nexus-denisonia: priced 2 days, 5:19:46.201575 ago",
-  "board chsherman-glenwood: priced 1 day, 16:39:50.296449 ago",
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 1 day, 17:23:14.585222 old"
+  "board nexus-denisonia: priced 2 days, 5:30:21.582183 ago",
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
+  "@C6Z": "agsist",
   "@C7H": "dtn",
   "@C7Z": "dtn",
   "@C8Z": "dtn",
@@ -142,7 +146,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "dtn",
+ "futures_source": "mixed",
  "dtn_futures": {
   "@C6Z": {
    "price": 4.34,
@@ -151,32 +155,32 @@
   },
   "@C7Z": {
    "price": 4.8875,
-   "change": -0.0375,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 5.0075,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.9825,
-   "change": -0.085,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.7225,
-   "change": -0.09,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.58,
-   "change": -0.04,
+   "change": 0.0,
    "time": null
   },
   "@C7H": {
    "price": 4.6025,
-   "change": -0.0475,
+   "change": 0.0,
    "time": null
   }
  }
