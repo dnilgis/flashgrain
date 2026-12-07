@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-07T07:30:15Z",
- "updated": "2026-12-07T07:30:15Z",
+ "checked": "2026-12-07T07:40:14Z",
+ "updated": "2026-12-07T07:40:14Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-07T01:30:15",
+ "quote_time": "2026-12-07T01:40:14",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.605,
-   "change": 0.0025,
+   "price": 4.5975,
+   "change": -0.005,
    "time": null
   },
   "@C7Z": {
-   "price": 4.89,
-   "change": 0.0025,
+   "price": 4.885,
+   "change": -0.0025,
    "time": null
   },
   "@C8Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.565,
-   "change": -0.015,
+   "price": 12.55,
+   "change": -0.03,
    "time": null
   },
   "@S7X": {
@@ -48,7 +48,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.96,
+    "cash": 3.95,
     "basis": -0.65
    },
    {
@@ -69,7 +69,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.77,
+    "cash": 11.75,
     "basis": -0.8
    },
    {
@@ -92,7 +92,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.96,
+    "cash": 3.95,
     "basis": -0.65
    },
    {
@@ -113,7 +113,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.77,
+    "cash": 11.75,
     "basis": -0.8
    },
    {
@@ -153,8 +153,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.89,
-   "change": 0.0025,
+   "price": 4.885,
+   "change": -0.0025,
    "time": null
   },
   "@C8Z": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.565,
-   "change": -0.015,
+   "price": 12.55,
+   "change": -0.03,
    "time": null
   },
   "@C7H": {
-   "price": 4.605,
-   "change": 0.0025,
+   "price": 4.5975,
+   "change": -0.005,
    "time": null
   }
  }
