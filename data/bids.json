@@ -1,39 +1,39 @@
 {
- "checked": "2026-12-08T01:05:47Z",
- "updated": "2026-12-08T01:05:47Z",
+ "checked": "2026-12-08T01:10:45Z",
+ "updated": "2026-12-08T01:10:45Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-07T19:05:47",
+ "quote_time": "2026-12-07T19:10:45",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
    "price": 4.5825,
-   "change": -0.02,
+   "change": 0.0,
    "time": null
   },
   "@C7Z": {
    "price": 4.87,
-   "change": -0.0175,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 4.98,
-   "change": -0.0275,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.5475,
-   "change": -0.0325,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.9575,
-   "change": -0.025,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.695,
-   "change": -0.0275,
+   "change": 0.0,
    "time": null
   },
   "@C6Z": {
@@ -134,10 +134,10 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 4:33:15.038233 ago",
-  "board nexus-denisonia: priced 5:12:26.179996 ago",
-  "board farmerscooperative-mccooljunction: priced 2:05:21.657944 ago",
-  "board premiercooperative1-dewey: priced 2:05:22.002147 ago",
+  "board adm-hoopestonil: priced 4:38:12.202995 ago",
+  "board nexus-denisonia: priced 5:17:23.296835 ago",
+  "board farmerscooperative-mccooljunction: priced 2:10:18.524699 ago",
+  "board premiercooperative1-dewey: priced 2:10:18.628788 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -158,32 +158,32 @@
   },
   "@C7Z": {
    "price": 4.87,
-   "change": -0.0175,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 4.98,
-   "change": -0.0275,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.9575,
-   "change": -0.025,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.695,
-   "change": -0.0275,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.5475,
-   "change": -0.0325,
+   "change": 0.0,
    "time": null
   },
   "@C7H": {
    "price": 4.5825,
-   "change": -0.02,
+   "change": 0.0,
    "time": null
   }
  }
