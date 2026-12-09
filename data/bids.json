@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-09T05:30:13Z",
- "updated": "2026-12-09T05:30:13Z",
+ "checked": "2026-12-09T05:40:11Z",
+ "updated": "2026-12-09T05:40:11Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-08T23:30:13",
+ "quote_time": "2026-12-08T23:40:11",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.525,
-   "change": -0.01,
+   "price": 4.5275,
+   "change": -0.0075,
    "time": null
   },
   "@C7Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.665,
-   "change": 0.02,
+   "price": 12.6725,
+   "change": 0.0275,
    "time": null
   },
   "@S7X": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.665,
-   "change": 0.02,
+   "price": 12.6725,
+   "change": 0.0275,
    "time": null
   },
   "@C7H": {
-   "price": 4.525,
-   "change": -0.01,
+   "price": 4.5275,
+   "change": -0.0075,
    "time": null
   }
  }
