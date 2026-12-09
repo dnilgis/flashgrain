@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-09T14:10:13Z",
- "updated": "2026-12-09T14:10:13Z",
+ "checked": "2026-12-09T14:20:14Z",
+ "updated": "2026-12-09T14:20:14Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-09T08:10:13",
+ "quote_time": "2026-12-09T08:20:14",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -39,7 +39,7 @@
   "@C6Z": {
    "price": 4.3525,
    "change": -0.0175,
-   "time": "2026-12-09T08:01:30"
+   "time": "2026-12-09T08:16:14"
   }
  },
  "dtn": {
