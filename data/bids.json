@@ -1,40 +1,45 @@
 {
- "checked": "2026-12-09T01:00:15Z",
- "updated": "2026-12-09T01:00:15Z",
+ "checked": "2026-12-09T01:10:14Z",
+ "updated": "2026-12-09T01:10:14Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-08T19:00:15",
+ "quote_time": "2026-12-08T19:10:14",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
    "price": 4.535,
-   "change": -0.0475,
+   "change": 0.0,
    "time": null
   },
   "@C7Z": {
    "price": 4.835,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 4.945,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.645,
-   "change": 0.0975,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.97,
-   "change": 0.0125,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.7025,
-   "change": 0.0075,
+   "change": 0.0,
    "time": null
+  },
+  "@C6Z": {
+   "price": 4.385,
+   "change": -0.0475,
+   "time": "2026-12-08T19:01:21"
   }
  },
  "dtn": {
@@ -127,16 +132,15 @@
    }
   ]
  },
+ "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 5:24:38.865326 ago",
-  "board nexus-denisonia: priced 3:39:26.033667 ago",
-  "board chsherman-glenwood: priced 4:41:40.172119 ago",
-  "board farmerscooperative-mccooljunction: priced 1:59:31.313983 ago",
-  "board premiercooperative1-dewey: priced 1:59:31.456646 ago",
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 5:11:54.770504 old"
+  "board nexus-denisonia: priced 3:49:24.717451 ago",
+  "board farmerscooperative-mccooljunction: priced 2:09:30.016044 ago",
+  "board premiercooperative1-dewey: priced 2:09:30.142575 ago",
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
+  "@C6Z": "agsist",
   "@C7H": "dtn",
   "@C7Z": "dtn",
   "@C8Z": "dtn",
@@ -144,7 +148,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "dtn",
+ "futures_source": "mixed",
  "dtn_futures": {
   "@C6Z": {
    "price": 4.34,
@@ -153,32 +157,32 @@
   },
   "@C7Z": {
    "price": 4.835,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
    "price": 4.945,
-   "change": -0.035,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
    "price": 11.97,
-   "change": 0.0125,
+   "change": 0.0,
    "time": null
   },
   "@S8X": {
    "price": 11.7025,
-   "change": 0.0075,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
    "price": 12.645,
-   "change": 0.0975,
+   "change": 0.0,
    "time": null
   },
   "@C7H": {
    "price": 4.535,
-   "change": -0.0475,
+   "change": 0.0,
    "time": null
   }
  }
