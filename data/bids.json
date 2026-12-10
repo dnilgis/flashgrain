@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-10T00:51:10Z",
- "updated": "2026-12-09T19:50:12Z",
+ "checked": "2026-12-10T01:04:12Z",
+ "updated": "2026-12-10T01:04:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-09T18:51:10",
+ "quote_time": "2026-12-09T19:04:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -35,11 +35,6 @@
    "price": 11.72,
    "change": 0.0175,
    "time": null
-  },
-  "@C6Z": {
-   "price": 4.3975,
-   "change": 0.0275,
-   "time": "2026-12-09T13:46:27"
   }
  },
  "dtn": {
@@ -132,12 +127,16 @@
    }
   ]
  },
- "extra_futures_source": "agsist",
  "backup_notes": [
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
+  "board adm-hoopestonil: priced 5:33:37.220341 ago",
+  "board nexus-denisonia: priced 5:23:43.371500 ago",
+  "board chsherman-glenwood: priced 5:23:43.522144 ago",
+  "board farmerscooperative-mccooljunction: priced 1:45:24.676279 ago",
+  "board premiercooperative1-dewey: priced 1:45:24.821009 ago",
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
+  "agsist: agsist prices.json is 5:17:48.069475 old"
  ],
  "futures_sources": {
-  "@C6Z": "agsist",
   "@C7H": "dtn",
   "@C7Z": "dtn",
   "@C8Z": "dtn",
@@ -145,7 +144,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "mixed",
+ "futures_source": "dtn",
  "dtn_futures": {
   "@C6Z": {
    "price": 4.34,
