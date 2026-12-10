@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-10T15:20:12Z",
- "updated": "2026-12-10T15:20:12Z",
+ "checked": "2026-12-10T15:30:14Z",
+ "updated": "2026-12-10T15:30:14Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-10T09:20:12",
+ "quote_time": "2026-12-10T09:30:14",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.5075,
-   "change": -0.0475,
+   "price": 4.51,
+   "change": -0.045,
    "time": null
   },
   "@C7Z": {
@@ -17,18 +17,18 @@
    "time": null
   },
   "@C8Z": {
-   "price": 4.92,
-   "change": -0.0275,
+   "price": 4.9275,
+   "change": -0.02,
    "time": null
   },
   "@S7F": {
-   "price": 12.7975,
-   "change": 0.1025,
+   "price": 12.8075,
+   "change": 0.1125,
    "time": null
   },
   "@S7X": {
-   "price": 12.0525,
-   "change": 0.0675,
+   "price": 12.0475,
+   "change": 0.0625,
    "time": null
   },
   "@S8X": {
@@ -62,14 +62,14 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.22,
+    "cash": 4.23,
     "basis": -0.7
    },
    {
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 12.0,
+    "cash": 12.01,
     "basis": -0.8
    },
    {
@@ -106,14 +106,14 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.22,
+    "cash": 4.23,
     "basis": -0.7
    },
    {
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 12.0,
+    "cash": 12.01,
     "basis": -0.8
    },
    {
@@ -158,13 +158,13 @@
    "time": null
   },
   "@C8Z": {
-   "price": 4.92,
-   "change": -0.0275,
+   "price": 4.9275,
+   "change": -0.02,
    "time": null
   },
   "@S7X": {
-   "price": 12.0525,
-   "change": 0.0675,
+   "price": 12.0475,
+   "change": 0.0625,
    "time": null
   },
   "@S8X": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.7975,
-   "change": 0.1025,
+   "price": 12.8075,
+   "change": 0.1125,
    "time": null
   },
   "@C7H": {
-   "price": 4.5075,
-   "change": -0.0475,
+   "price": 4.51,
+   "change": -0.045,
    "time": null
   }
  }
