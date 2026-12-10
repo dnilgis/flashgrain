@@ -1,37 +1,37 @@
 {
  "id": "ace",
- "checked": "2026-12-10T16:10:15Z",
- "updated": "2026-12-10T16:10:15Z",
+ "checked": "2026-12-10T16:20:25Z",
+ "updated": "2026-12-10T16:20:25Z",
  "source": "https://aceethanol.o.bushelsites.com/cashbidssingle-3578",
  "quote_time": null,
  "rows": [
   {
    "label": "Dec 2026",
-   "cash": 3.92,
+   "cash": 3.93,
    "basis": -0.6,
    "futures_month": "Mar 27 Corn",
-   "futures": 4.5225
+   "futures": 4.525
   },
   {
    "label": "Jan 2027",
-   "cash": 3.97,
+   "cash": 3.98,
    "basis": -0.55,
    "futures_month": "Mar 27 Corn",
-   "futures": 4.5225
+   "futures": 4.525
   },
   {
    "label": "Feb 2027",
-   "cash": 4.02,
+   "cash": 4.03,
    "basis": -0.5,
    "futures_month": "Mar 27 Corn",
-   "futures": 4.5225
+   "futures": 4.525
   },
   {
    "label": "Mar 2027",
-   "cash": 4.02,
+   "cash": 4.03,
    "basis": -0.5,
    "futures_month": "Mar 27 Corn",
-   "futures": 4.5225
+   "futures": 4.525
   },
   {
    "label": "Apr 2027",
@@ -66,14 +66,14 @@
    "cash": 4.19,
    "basis": -0.48,
    "futures_month": "Sep 27 Corn",
-   "futures": 4.6675
+   "futures": 4.67
   },
   {
    "label": "Sep 2027",
    "cash": 4.19,
    "basis": -0.48,
    "futures_month": "Sep 27 Corn",
-   "futures": 4.6675
+   "futures": 4.67
   }
  ]
 }
