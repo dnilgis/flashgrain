@@ -2,6 +2,6 @@
  "id": "northside",
  "source": "http://grain.northsideelevator.com/index.cfm?show=11&mid=3",
  "rows": [],
- "error": "their board showed no soybean bids (no bid table on the page).",
- "error_at": "2026-12-10T12:50:19Z"
+ "error": "<urlopen error [Errno -5] No address associated with hostname>",
+ "error_at": "2026-12-10T13:50:15Z"
 }
