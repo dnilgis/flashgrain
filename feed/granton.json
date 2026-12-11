@@ -1,8 +1,8 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2026-12-11T06:30:29.651Z",
- "observed": "2026-12-11T06:30:21Z",
- "pricedAt": "2026-12-11T06:30:21Z",
+ "generated": "2026-12-11T06:40:16.557Z",
+ "observed": "2026-12-11T06:40:12Z",
+ "pricedAt": "2026-12-11T06:40:12Z",
  "status": "ok",
  "terms": {
   "note": "Flash Grain's own posted cash bids and basis, as shown on flshgrn.com. No exchange-licensed futures prices are included. Bids are indications, not offers, and change without notice. Call the elevator to confirm before hauling.",
