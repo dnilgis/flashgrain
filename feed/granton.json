@@ -1,22 +1,16 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2026-12-11T00:50:16.884Z",
- "observed": "2026-12-11T00:50:12Z",
- "pricedAt": "2026-12-10T20:00:50Z",
+ "generated": "2026-12-11T01:00:18.977Z",
+ "observed": "2026-12-11T01:00:16Z",
+ "pricedAt": "2026-12-11T01:00:16Z",
  "status": "ok",
  "terms": {
   "note": "Flash Grain's own posted cash bids and basis, as shown on flshgrn.com. No exchange-licensed futures prices are included. Bids are indications, not offers, and change without notice. Call the elevator to confirm before hauling.",
   "contact": "office@flashgrain.com"
  },
  "location": "Granton",
- "count": 5,
+ "count": 4,
  "bids": [
-  {
-   "commodity": "Corn",
-   "delivery": "Fall 26",
-   "basis": -0.6,
-   "cashPrice": 3.73
-  },
   {
    "commodity": "Corn",
    "delivery": "Fall 27",
