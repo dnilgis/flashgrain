@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-14T15:40:12Z",
- "updated": "2026-12-14T15:40:12Z",
+ "checked": "2026-12-14T15:50:13Z",
+ "updated": "2026-12-14T15:50:13Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T09:40:12",
+ "quote_time": "2026-12-14T09:50:13",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.4575,
-   "change": 0.0175,
+   "price": 4.46,
+   "change": 0.02,
    "time": null
   },
   "@C7Z": {
-   "price": 4.77,
-   "change": 0.0025,
+   "price": 4.7675,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.5825,
-   "change": -0.06,
+   "price": 12.5875,
+   "change": -0.055,
    "time": null
   },
   "@S7X": {
-   "price": 11.9425,
-   "change": -0.0375,
+   "price": 11.94,
+   "change": -0.04,
    "time": null
   },
   "@S8X": {
@@ -39,7 +39,7 @@
   "@C6Z": {
    "price": 4.2675,
    "change": -0.005,
-   "time": "2026-12-14T09:31:28"
+   "time": "2026-12-14T09:46:29"
   }
  },
  "dtn": {
@@ -69,7 +69,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.78,
+    "cash": 11.79,
     "basis": -0.8
    },
    {
@@ -113,7 +113,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.78,
+    "cash": 11.79,
     "basis": -0.8
    },
    {
@@ -153,8 +153,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.77,
-   "change": 0.0025,
+   "price": 4.7675,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
@@ -163,8 +163,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.9425,
-   "change": -0.0375,
+   "price": 11.94,
+   "change": -0.04,
    "time": null
   },
   "@S8X": {
@@ -173,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.5825,
-   "change": -0.06,
+   "price": 12.5875,
+   "change": -0.055,
    "time": null
   },
   "@C7H": {
-   "price": 4.4575,
-   "change": 0.0175,
+   "price": 4.46,
+   "change": 0.02,
    "time": null
   }
  }
