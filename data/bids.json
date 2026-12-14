@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-14T01:20:52Z",
- "updated": "2026-12-14T01:20:52Z",
+ "checked": "2026-12-14T01:30:24Z",
+ "updated": "2026-12-14T01:30:24Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-13T19:20:52",
+ "quote_time": "2026-12-13T19:30:24",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.4475,
-   "change": 0.0075,
+   "price": 4.445,
+   "change": 0.005,
    "time": null
   },
   "@C7Z": {
-   "price": 4.7725,
-   "change": 0.005,
+   "price": 4.7675,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.655,
-   "change": 0.0125,
+   "price": 12.6525,
+   "change": 0.01,
    "time": null
   },
   "@S7X": {
-   "price": 11.985,
-   "change": 0.005,
+   "price": 11.9675,
+   "change": -0.0125,
    "time": null
   },
   "@S8X": {
@@ -69,14 +69,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.14,
+    "cash": 11.12,
     "basis": -0.85
    },
    {
@@ -113,14 +113,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.86,
+    "cash": 11.85,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.14,
+    "cash": 11.12,
     "basis": -0.85
    },
    {
@@ -134,11 +134,6 @@
  },
  "extra_futures_source": "agsist",
  "backup_notes": [
-  "board adm-hoopestonil: priced 2 days, 5:50:25.385690 ago",
-  "board nexus-denisonia: priced 2 days, 5:40:24.483100 ago",
-  "board chsherman-glenwood: priced 2 days, 5:20:24.605079 ago",
-  "board farmerscooperative-mccooljunction: priced 2:42:17.714913 ago",
-  "board premiercooperative1-dewey: priced 2:42:17.812245 ago",
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
@@ -158,8 +153,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.7725,
-   "change": 0.005,
+   "price": 4.7675,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
@@ -168,8 +163,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.985,
-   "change": 0.005,
+   "price": 11.9675,
+   "change": -0.0125,
    "time": null
   },
   "@S8X": {
@@ -178,13 +173,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.655,
-   "change": 0.0125,
+   "price": 12.6525,
+   "change": 0.01,
    "time": null
   },
   "@C7H": {
-   "price": 4.4475,
-   "change": 0.0075,
+   "price": 4.445,
+   "change": 0.005,
    "time": null
   }
  }
