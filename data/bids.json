@@ -1,45 +1,40 @@
 {
- "checked": "2026-12-15T00:44:19Z",
- "updated": "2026-12-14T19:50:11Z",
+ "checked": "2026-12-15T01:32:44Z",
+ "updated": "2026-12-15T01:32:44Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T18:44:19",
+ "quote_time": "2026-12-14T19:32:44",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.45,
-   "change": 0.01,
+   "price": 4.445,
+   "change": -0.005,
    "time": null
   },
   "@C7Z": {
-   "price": 4.7525,
-   "change": -0.015,
+   "price": 4.745,
+   "change": -0.0075,
    "time": null
   },
   "@C8Z": {
    "price": 4.8825,
-   "change": -0.0075,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
-   "price": 12.54,
-   "change": -0.1025,
+   "price": 12.5225,
+   "change": -0.0175,
    "time": null
   },
   "@S7X": {
-   "price": 11.93,
-   "change": -0.05,
+   "price": 11.935,
+   "change": 0.005,
    "time": null
   },
   "@S8X": {
    "price": 11.6725,
-   "change": -0.045,
+   "change": 0.0,
    "time": null
-  },
-  "@C6Z": {
-   "price": 4.255,
-   "change": -0.0175,
-   "time": "2026-12-14T13:46:12"
   }
  },
  "dtn": {
@@ -69,14 +64,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.74,
+    "cash": 11.72,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.08,
+    "cash": 11.09,
     "basis": -0.85
    },
    {
@@ -113,14 +108,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.74,
+    "cash": 11.72,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.08,
+    "cash": 11.09,
     "basis": -0.85
    },
    {
@@ -132,12 +127,12 @@
    }
   ]
  },
- "extra_futures_source": "agsist",
  "backup_notes": [
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
+  "board premiercooperative1-dewey: priced 2:30:29.324683 ago",
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
+  "agsist: agsist prices.json is 5:46:34.503254 old"
  ],
  "futures_sources": {
-  "@C6Z": "agsist",
   "@C7H": "dtn",
   "@C7Z": "dtn",
   "@C8Z": "dtn",
@@ -145,7 +140,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "mixed",
+ "futures_source": "dtn",
  "dtn_futures": {
   "@C6Z": {
    "price": 4.34,
@@ -153,33 +148,33 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.7525,
-   "change": -0.015,
+   "price": 4.745,
+   "change": -0.0075,
    "time": null
   },
   "@C8Z": {
    "price": 4.8825,
-   "change": -0.0075,
+   "change": 0.0,
    "time": null
   },
   "@S7X": {
-   "price": 11.93,
-   "change": -0.05,
+   "price": 11.935,
+   "change": 0.005,
    "time": null
   },
   "@S8X": {
    "price": 11.6725,
-   "change": -0.045,
+   "change": 0.0,
    "time": null
   },
   "@S7F": {
-   "price": 12.54,
-   "change": -0.1025,
+   "price": 12.5225,
+   "change": -0.0175,
    "time": null
   },
   "@C7H": {
-   "price": 4.45,
-   "change": 0.01,
+   "price": 4.445,
+   "change": -0.005,
    "time": null
   }
  }
