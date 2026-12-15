@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-15T02:41:34Z",
- "updated": "2026-12-15T02:41:34Z",
+ "checked": "2026-12-15T02:50:28Z",
+ "updated": "2026-12-15T02:50:28Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T20:41:34",
+ "quote_time": "2026-12-14T20:50:28",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.4775,
-   "change": -0.0625,
+   "price": 12.48,
+   "change": -0.06,
    "time": null
   },
   "@S7X": {
-   "price": 11.8975,
-   "change": -0.0325,
+   "price": 11.9,
+   "change": -0.03,
    "time": null
   },
   "@S8X": {
@@ -129,7 +129,7 @@
  },
  "backup_notes": [
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 6:55:24.359173 old"
+  "agsist: agsist prices.json is 7:04:19.814233 old"
  ],
  "futures_sources": {
   "@C7H": "dtn",
@@ -157,8 +157,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.8975,
-   "change": -0.0325,
+   "price": 11.9,
+   "change": -0.03,
    "time": null
   },
   "@S8X": {
@@ -167,8 +167,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.4775,
-   "change": -0.0625,
+   "price": 12.48,
+   "change": -0.06,
    "time": null
   },
   "@C7H": {
