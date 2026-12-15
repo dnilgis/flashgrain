@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-15T02:50:28Z",
- "updated": "2026-12-15T02:50:28Z",
+ "checked": "2026-12-15T03:00:56Z",
+ "updated": "2026-12-15T03:00:56Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T20:50:28",
+ "quote_time": "2026-12-14T21:00:56",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.48,
-   "change": -0.06,
+   "price": 12.475,
+   "change": -0.065,
    "time": null
   },
   "@S7X": {
@@ -129,7 +129,7 @@
  },
  "backup_notes": [
   "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 7:04:19.814233 old"
+  "agsist: agsist prices.json is 7:14:46.282440 old"
  ],
  "futures_sources": {
   "@C7H": "dtn",
@@ -167,8 +167,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.48,
-   "change": -0.06,
+   "price": 12.475,
+   "change": -0.065,
    "time": null
   },
   "@C7H": {
