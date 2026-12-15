@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-15T05:24:41Z",
- "updated": "2026-12-15T05:24:41Z",
+ "checked": "2026-12-15T05:36:22Z",
+ "updated": "2026-12-15T05:36:22Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T23:24:41",
+ "quote_time": "2026-12-14T23:36:22",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.45,
-   "change": 0.0,
+   "price": 4.455,
+   "change": 0.005,
    "time": null
   },
   "@C7Z": {
-   "price": 4.75,
-   "change": -0.0025,
+   "price": 4.755,
+   "change": 0.0025,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.475,
-   "change": -0.065,
+   "price": 12.485,
+   "change": -0.055,
    "time": null
   },
   "@S7X": {
-   "price": 11.895,
-   "change": -0.035,
+   "price": 11.9075,
+   "change": -0.0225,
    "time": null
   },
   "@S8X": {
@@ -43,14 +43,14 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.8,
+    "cash": 3.81,
     "basis": -0.65
    },
    {
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.1,
+    "cash": 4.11,
     "basis": -0.65
    },
    {
@@ -64,14 +64,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.68,
+    "cash": 11.69,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.05,
+    "cash": 11.06,
     "basis": -0.85
    },
    {
@@ -87,14 +87,14 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.8,
+    "cash": 3.81,
     "basis": -0.65
    },
    {
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.1,
+    "cash": 4.11,
     "basis": -0.65
    },
    {
@@ -108,14 +108,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.68,
+    "cash": 11.69,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.05,
+    "cash": 11.06,
     "basis": -0.85
    },
    {
@@ -128,8 +128,7 @@
   ]
  },
  "backup_notes": [
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 2:09:55.532330 old"
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
   "@C7H": "dtn",
@@ -147,8 +146,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.75,
-   "change": -0.0025,
+   "price": 4.755,
+   "change": 0.0025,
    "time": null
   },
   "@C8Z": {
@@ -157,8 +156,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.895,
-   "change": -0.035,
+   "price": 11.9075,
+   "change": -0.0225,
    "time": null
   },
   "@S8X": {
@@ -167,13 +166,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.475,
-   "change": -0.065,
+   "price": 12.485,
+   "change": -0.055,
    "time": null
   },
   "@C7H": {
-   "price": 4.45,
-   "change": 0.0,
+   "price": 4.455,
+   "change": 0.005,
    "time": null
   }
  }
