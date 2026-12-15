@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-15T03:10:48Z",
- "updated": "2026-12-15T03:10:48Z",
+ "checked": "2026-12-15T03:23:56Z",
+ "updated": "2026-12-15T03:23:56Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-14T21:10:48",
+ "quote_time": "2026-12-14T21:23:56",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.46,
-   "change": -0.08,
+   "price": 12.465,
+   "change": -0.075,
    "time": null
   },
   "@S7X": {
-   "price": 11.8875,
-   "change": -0.0425,
+   "price": 11.89,
+   "change": -0.04,
    "time": null
   },
   "@S8X": {
@@ -64,7 +64,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.66,
+    "cash": 11.67,
     "basis": -0.8
    },
    {
@@ -108,7 +108,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.66,
+    "cash": 11.67,
     "basis": -0.8
    },
    {
@@ -128,8 +128,7 @@
   ]
  },
  "backup_notes": [
-  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 7:24:39.082767 old"
+  "yahoo ZCZ26.CBT: HTTP Error 429: Too Many Requests"
  ],
  "futures_sources": {
   "@C7H": "dtn",
@@ -157,8 +156,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.8875,
-   "change": -0.0425,
+   "price": 11.89,
+   "change": -0.04,
    "time": null
   },
   "@S8X": {
@@ -167,8 +166,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.46,
-   "change": -0.08,
+   "price": 12.465,
+   "change": -0.075,
    "time": null
   },
   "@C7H": {
