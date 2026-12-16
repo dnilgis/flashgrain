@@ -1,29 +1,29 @@
 {
- "checked": "2026-12-16T08:50:11Z",
- "updated": "2026-12-16T08:50:11Z",
+ "checked": "2026-12-16T09:04:35Z",
+ "updated": "2026-12-16T09:04:35Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-16T02:50:11",
+ "quote_time": "2026-12-16T03:04:35",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.4125,
-   "change": -0.025,
+   "price": 4.405,
+   "change": -0.0325,
    "time": null
   },
   "@C7Z": {
-   "price": 4.7225,
-   "change": -0.0175,
-   "time": null
-  },
-  "@C8Z": {
-   "price": 4.85,
+   "price": 4.7175,
    "change": -0.0225,
    "time": null
   },
+  "@C8Z": {
+   "price": 4.8425,
+   "change": -0.03,
+   "time": null
+  },
   "@S7F": {
-   "price": 12.435,
-   "change": 0.03,
+   "price": 12.43,
+   "change": 0.025,
    "time": null
   },
   "@S7X": {
@@ -57,14 +57,14 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.15,
+    "cash": 4.14,
     "basis": -0.7
    },
    {
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.64,
+    "cash": 11.63,
     "basis": -0.8
    },
    {
@@ -101,14 +101,14 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.15,
+    "cash": 4.14,
     "basis": -0.7
    },
    {
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.64,
+    "cash": 11.63,
     "basis": -0.8
    },
    {
@@ -138,13 +138,13 @@
  "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
-   "price": 4.7225,
-   "change": -0.0175,
+   "price": 4.7175,
+   "change": -0.0225,
    "time": null
   },
   "@C8Z": {
-   "price": 4.85,
-   "change": -0.0225,
+   "price": 4.8425,
+   "change": -0.03,
    "time": null
   },
   "@S7X": {
@@ -158,13 +158,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.435,
-   "change": 0.03,
+   "price": 12.43,
+   "change": 0.025,
    "time": null
   },
   "@C7H": {
-   "price": 4.4125,
-   "change": -0.025,
+   "price": 4.405,
+   "change": -0.0325,
    "time": null
   }
  }
