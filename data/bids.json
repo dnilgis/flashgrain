@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-16T15:50:10Z",
- "updated": "2026-12-16T15:50:10Z",
+ "checked": "2026-12-16T16:00:19Z",
+ "updated": "2026-12-16T16:00:19Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-16T09:50:10",
+ "quote_time": "2026-12-16T10:00:19",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -12,8 +12,8 @@
    "time": null
   },
   "@C7Z": {
-   "price": 4.7125,
-   "change": -0.0275,
+   "price": 4.71,
+   "change": -0.03,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.51,
-   "change": 0.105,
+   "price": 12.5025,
+   "change": 0.0975,
    "time": null
   },
   "@S7X": {
-   "price": 11.9125,
-   "change": 0.0575,
+   "price": 11.9075,
+   "change": 0.0525,
    "time": null
   },
   "@S8X": {
@@ -64,7 +64,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.71,
+    "cash": 11.7,
     "basis": -0.8
    },
    {
@@ -108,7 +108,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.71,
+    "cash": 11.7,
     "basis": -0.8
    },
    {
@@ -138,8 +138,8 @@
  "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
-   "price": 4.7125,
-   "change": -0.0275,
+   "price": 4.71,
+   "change": -0.03,
    "time": null
   },
   "@C8Z": {
@@ -148,8 +148,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.9125,
-   "change": 0.0575,
+   "price": 11.9075,
+   "change": 0.0525,
    "time": null
   },
   "@S8X": {
@@ -158,8 +158,8 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.51,
-   "change": 0.105,
+   "price": 12.5025,
+   "change": 0.0975,
    "time": null
   },
   "@C7H": {
