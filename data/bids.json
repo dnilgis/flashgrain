@@ -1,34 +1,34 @@
 {
- "checked": "2026-12-17T17:20:11Z",
- "updated": "2026-12-17T17:20:11Z",
+ "checked": "2026-12-17T17:30:19Z",
+ "updated": "2026-12-17T17:30:19Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-17T11:20:11",
+ "quote_time": "2026-12-17T11:30:19",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.3675,
-   "change": -0.01,
+   "price": 4.37,
+   "change": -0.0075,
    "time": null
   },
   "@C7Z": {
-   "price": 4.69,
-   "change": -0.005,
+   "price": 4.695,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
-   "price": 4.8075,
-   "change": -0.0175,
+   "price": 4.81,
+   "change": -0.015,
    "time": null
   },
   "@S7F": {
-   "price": 12.5125,
-   "change": 0.0925,
+   "price": 12.5075,
+   "change": 0.0875,
    "time": null
   },
   "@S7X": {
-   "price": 11.97,
-   "change": 0.105,
+   "price": 11.9725,
+   "change": 0.1075,
    "time": null
   },
   "@S8X": {
@@ -50,7 +50,7 @@
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.04,
+    "cash": 4.05,
     "basis": -0.65
    },
    {
@@ -94,7 +94,7 @@
     "label": "Fall 27",
     "commodity": "Corn",
     "symbol": "@C7Z",
-    "cash": 4.04,
+    "cash": 4.05,
     "basis": -0.65
    },
    {
@@ -138,18 +138,18 @@
  "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
-   "price": 4.69,
-   "change": -0.005,
+   "price": 4.695,
+   "change": 0.0,
    "time": null
   },
   "@C8Z": {
-   "price": 4.8075,
-   "change": -0.0175,
+   "price": 4.81,
+   "change": -0.015,
    "time": null
   },
   "@S7X": {
-   "price": 11.97,
-   "change": 0.105,
+   "price": 11.9725,
+   "change": 0.1075,
    "time": null
   },
   "@S8X": {
@@ -158,13 +158,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.5125,
-   "change": 0.0925,
+   "price": 12.5075,
+   "change": 0.0875,
    "time": null
   },
   "@C7H": {
-   "price": 4.3675,
-   "change": -0.01,
+   "price": 4.37,
+   "change": -0.0075,
    "time": null
   }
  }
