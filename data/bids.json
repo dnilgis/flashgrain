@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-17T18:20:10Z",
- "updated": "2026-12-17T18:20:10Z",
+ "checked": "2026-12-17T18:30:12Z",
+ "updated": "2026-12-17T18:30:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-17T12:20:10",
+ "quote_time": "2026-12-17T12:30:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.3925,
-   "change": 0.015,
+   "price": 4.395,
+   "change": 0.0175,
    "time": null
   },
   "@C7Z": {
@@ -17,18 +17,18 @@
    "time": null
   },
   "@C8Z": {
-   "price": 4.8275,
-   "change": 0.0025,
+   "price": 4.8375,
+   "change": 0.0125,
    "time": null
   },
   "@S7F": {
-   "price": 12.58,
-   "change": 0.16,
+   "price": 12.5825,
+   "change": 0.1625,
    "time": null
   },
   "@S7X": {
-   "price": 12.04,
-   "change": 0.175,
+   "price": 12.0425,
+   "change": 0.1775,
    "time": null
   },
   "@S8X": {
@@ -43,7 +43,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.74,
+    "cash": 3.75,
     "basis": -0.65
    },
    {
@@ -57,7 +57,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.13,
+    "cash": 4.14,
     "basis": -0.7
    },
    {
@@ -87,7 +87,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.74,
+    "cash": 3.75,
     "basis": -0.65
    },
    {
@@ -101,7 +101,7 @@
     "label": "Fall 28",
     "commodity": "Corn",
     "symbol": "@C8Z",
-    "cash": 4.13,
+    "cash": 4.14,
     "basis": -0.7
    },
    {
@@ -143,13 +143,13 @@
    "time": null
   },
   "@C8Z": {
-   "price": 4.8275,
-   "change": 0.0025,
+   "price": 4.8375,
+   "change": 0.0125,
    "time": null
   },
   "@S7X": {
-   "price": 12.04,
-   "change": 0.175,
+   "price": 12.0425,
+   "change": 0.1775,
    "time": null
   },
   "@S8X": {
@@ -158,13 +158,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.58,
-   "change": 0.16,
+   "price": 12.5825,
+   "change": 0.1625,
    "time": null
   },
   "@C7H": {
-   "price": 4.3925,
-   "change": 0.015,
+   "price": 4.395,
+   "change": 0.0175,
    "time": null
   }
  }
