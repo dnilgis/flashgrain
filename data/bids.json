@@ -1,19 +1,19 @@
 {
- "checked": "2026-12-17T13:40:17Z",
- "updated": "2026-12-17T13:40:17Z",
+ "checked": "2026-12-17T13:50:12Z",
+ "updated": "2026-12-17T13:50:12Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-17T07:40:17",
+ "quote_time": "2026-12-17T07:50:12",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.405,
-   "change": 0.0275,
+   "price": 4.395,
+   "change": 0.0175,
    "time": null
   },
   "@C7Z": {
-   "price": 4.7225,
-   "change": 0.0275,
+   "price": 4.715,
+   "change": 0.02,
    "time": null
   },
   "@C8Z": {
@@ -22,13 +22,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.5375,
-   "change": 0.1175,
+   "price": 12.53,
+   "change": 0.11,
    "time": null
   },
   "@S7X": {
-   "price": 11.965,
-   "change": 0.1,
+   "price": 11.96,
+   "change": 0.095,
    "time": null
   },
   "@S8X": {
@@ -43,7 +43,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.76,
+    "cash": 3.75,
     "basis": -0.65
    },
    {
@@ -64,14 +64,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.74,
+    "cash": 11.73,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.12,
+    "cash": 11.11,
     "basis": -0.85
    },
    {
@@ -87,7 +87,7 @@
     "label": "Dec",
     "commodity": "Corn",
     "symbol": "@C7H",
-    "cash": 3.76,
+    "cash": 3.75,
     "basis": -0.65
    },
    {
@@ -108,14 +108,14 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7F",
-    "cash": 11.74,
+    "cash": 11.73,
     "basis": -0.8
    },
    {
     "label": "Fall 27",
     "commodity": "Soybeans",
     "symbol": "@S7X",
-    "cash": 11.12,
+    "cash": 11.11,
     "basis": -0.85
    },
    {
@@ -138,8 +138,8 @@
  "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
-   "price": 4.7225,
-   "change": 0.0275,
+   "price": 4.715,
+   "change": 0.02,
    "time": null
   },
   "@C8Z": {
@@ -148,8 +148,8 @@
    "time": null
   },
   "@S7X": {
-   "price": 11.965,
-   "change": 0.1,
+   "price": 11.96,
+   "change": 0.095,
    "time": null
   },
   "@S8X": {
@@ -158,13 +158,13 @@
    "time": null
   },
   "@S7F": {
-   "price": 12.5375,
-   "change": 0.1175,
+   "price": 12.53,
+   "change": 0.11,
    "time": null
   },
   "@C7H": {
-   "price": 4.405,
-   "change": 0.0275,
+   "price": 4.395,
+   "change": 0.0175,
    "time": null
   }
  }
