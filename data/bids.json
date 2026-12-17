@@ -1,40 +1,30 @@
 {
- "checked": "2026-12-17T03:40:10Z",
- "updated": "2026-12-17T03:40:10Z",
- "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-16T21:40:10",
- "quote_time_source": "run",
+ "checked": "2026-12-17T03:50:10Z",
+ "updated": "2026-12-17T03:50:10Z",
+ "source": "backup:agsist+boards",
+ "quote_time": "2026-12-16T21:40:27",
+ "quote_time_source": "backup",
  "dtn_as_of": null,
  "futures": {
-  "@C7H": {
-   "price": 4.3925,
-   "change": 0.015,
-   "time": null
-  },
   "@C7Z": {
    "price": 4.7125,
-   "change": 0.0175,
-   "time": null
-  },
-  "@C8Z": {
-   "price": 4.825,
-   "change": 0.0,
-   "time": null
-  },
-  "@S7F": {
-   "price": 12.41,
-   "change": -0.01,
-   "time": null
+   "change": -0.0275,
+   "time": "2026-12-16T21:40:27"
   },
   "@S7X": {
    "price": 11.875,
-   "change": 0.01,
-   "time": null
+   "change": 0.02,
+   "time": "2026-12-16T21:40:27"
+  },
+  "@C8Z": {
+   "price": 4.83,
+   "change": -0.0425,
+   "time": "2026-12-16T21:01:18"
   },
   "@S8X": {
    "price": 11.6625,
-   "change": 0.0075,
-   "time": null
+   "change": 0.025,
+   "time": "2026-12-16T21:01:18"
   }
  },
  "dtn": {
@@ -127,15 +117,18 @@
    }
   ]
  },
+ "futures_source": "agsist+boards",
+ "dtn_error": "all fetches failed; bids.json left unchanged. last error: https://flashgrains.com/index.cfm?show=11&mid=3: <urlopen error timed out>",
+ "backup_notes": [
+  "yahoo ZCZ28.CBT: HTTP Error 429: Too Many Requests",
+  "yahoo ZSX28.CBT: HTTP Error 429: Too Many Requests"
+ ],
  "futures_sources": {
-  "@C7H": "dtn",
-  "@C7Z": "dtn",
-  "@C8Z": "dtn",
-  "@S7F": "dtn",
-  "@S7X": "dtn",
-  "@S8X": "dtn"
+  "@C7Z": "boards",
+  "@C8Z": "agsist",
+  "@S7X": "boards",
+  "@S8X": "agsist"
  },
- "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
    "price": 4.7125,
