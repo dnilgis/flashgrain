@@ -1,14 +1,14 @@
 {
- "checked": "2026-12-24T19:30:20Z",
- "updated": "2026-12-24T19:00:20Z",
- "source": "backup:dtn",
- "quote_time": "2026-12-24T13:00:20",
+ "checked": "2026-12-24T19:40:16Z",
+ "updated": "2026-12-24T19:40:16Z",
+ "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
+ "quote_time": "2026-12-24T13:40:16",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
   "@C7H": {
-   "price": 4.46,
-   "change": -0.01,
+   "price": 4.4575,
+   "change": -0.0125,
    "time": null
   },
   "@C7Z": {
@@ -22,8 +22,8 @@
    "time": null
   },
   "@S7H": {
-   "price": 12.76,
-   "change": -0.0825,
+   "price": 12.765,
+   "change": -0.0775,
    "time": null
   },
   "@S7X": {
@@ -64,7 +64,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7H",
-    "cash": 11.96,
+    "cash": 11.97,
     "basis": -0.8
    },
    {
@@ -108,7 +108,7 @@
     "label": "Dec",
     "commodity": "Soybeans",
     "symbol": "@S7H",
-    "cash": 11.96,
+    "cash": 11.97,
     "basis": -0.8
    },
    {
@@ -127,21 +127,6 @@
    }
   ]
  },
- "futures_source": "dtn",
- "dtn_error": "all fetches failed; bids.json left unchanged. last error: https://flashgrains.com/index.cfm?show=11&mid=3: <urlopen error timed out>",
- "backup_notes": [
-  "board adm-hoopestonil: HTTP Error 404: Not Found",
-  "board nexus-denisonia: priced 4:20:49.679310 ago",
-  "board chsherman-glenwood: priced 1 day, 23:40:29.831770 ago",
-  "board farmerscooperative-mccooljunction: priced 4:30:25.963538 ago",
-  "board premiercooperative1-dewey: priced 4:20:50.113987 ago",
-  "yahoo ZCZ27.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZCZ28.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZSX27.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZSX28.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 1 day, 0:59:53.685323 old",
-  "kept the close: CBOT closed since Thu 12:05"
- ],
  "futures_sources": {
   "@C7H": "dtn",
   "@C7Z": "dtn",
@@ -150,6 +135,7 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
+ "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
    "price": 4.8425,
@@ -177,13 +163,13 @@
    "time": null
   },
   "@C7H": {
-   "price": 4.46,
-   "change": -0.01,
+   "price": 4.4575,
+   "change": -0.0125,
    "time": null
   },
   "@S7H": {
-   "price": 12.76,
-   "change": -0.0825,
+   "price": 12.765,
+   "change": -0.0775,
    "time": null
   }
  }
