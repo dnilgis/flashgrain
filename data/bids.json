@@ -1,7 +1,7 @@
 {
- "checked": "2026-12-24T21:10:13Z",
+ "checked": "2026-12-24T21:13:59Z",
  "updated": "2026-12-24T21:10:13Z",
- "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
+ "source": "backup:dtn",
  "quote_time": "2026-12-24T15:10:13",
  "quote_time_source": "run",
  "dtn_as_of": null,
@@ -127,6 +127,18 @@
    }
   ]
  },
+ "futures_source": "dtn",
+ "dtn_error": "all fetches failed; bids.json left unchanged. last error: https://flashgrains.com/index.cfm?show=11&mid=3: <urlopen error timed out>",
+ "backup_notes": [
+  "board adm-hoopestonil: HTTP Error 404: Not Found",
+  "board chsherman-glenwood: priced 2 days, 1:24:06.922404 ago",
+  "yahoo ZCZ27.CBT: HTTP Error 429: Too Many Requests",
+  "yahoo ZCZ28.CBT: HTTP Error 429: Too Many Requests",
+  "yahoo ZSX27.CBT: HTTP Error 429: Too Many Requests",
+  "yahoo ZSX28.CBT: HTTP Error 429: Too Many Requests",
+  "agsist: agsist prices.json is 1 day, 2:43:30.579280 old",
+  "kept the close: CBOT closed since Thu 12:05"
+ ],
  "futures_sources": {
   "@C7H": "dtn",
   "@C7Z": "dtn",
@@ -135,7 +147,6 @@
   "@S7X": "dtn",
   "@S8X": "dtn"
  },
- "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
    "price": 4.845,
