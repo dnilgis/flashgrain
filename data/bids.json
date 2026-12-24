@@ -1,5 +1,5 @@
 {
- "checked": "2026-12-24T19:50:29Z",
+ "checked": "2026-12-24T20:00:18Z",
  "updated": "2026-12-24T19:40:16Z",
  "source": "backup:dtn",
  "quote_time": "2026-12-24T13:40:16",
@@ -131,15 +131,14 @@
  "dtn_error": "all fetches failed; bids.json left unchanged. last error: https://flashgrains.com/index.cfm?show=11&mid=3: <urlopen error timed out>",
  "backup_notes": [
   "board adm-hoopestonil: HTTP Error 404: Not Found",
-  "board nexus-denisonia: priced 4:40:56.815557 ago",
-  "board chsherman-glenwood: priced 2 days, 0:00:36.988219 ago",
-  "board farmerscooperative-mccooljunction: priced 4:50:33.153084 ago",
-  "board premiercooperative1-dewey: priced 4:40:57.296252 ago",
+  "board nexus-denisonia: priced 4:50:46.592323 ago",
+  "board chsherman-glenwood: priced 2 days, 0:10:26.707833 ago",
+  "board premiercooperative1-dewey: priced 4:50:46.902683 ago",
   "yahoo ZCZ27.CBT: HTTP Error 429: Too Many Requests",
   "yahoo ZCZ28.CBT: HTTP Error 429: Too Many Requests",
   "yahoo ZSX27.CBT: HTTP Error 429: Too Many Requests",
   "yahoo ZSX28.CBT: HTTP Error 429: Too Many Requests",
-  "agsist: agsist prices.json is 1 day, 1:20:00.601658 old",
+  "agsist: agsist prices.json is 1 day, 1:29:50.103190 old",
   "kept the close: CBOT closed since Thu 12:05"
  ],
  "futures_sources": {
