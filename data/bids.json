@@ -1,30 +1,40 @@
 {
- "checked": "2026-12-30T19:43:20Z",
- "updated": "2026-12-30T19:43:20Z",
- "source": "backup:agsist",
- "quote_time": "2026-12-30T13:43:58",
- "quote_time_source": "backup",
+ "checked": "2026-12-30T19:50:14Z",
+ "updated": "2026-12-30T19:50:14Z",
+ "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
+ "quote_time": "2026-12-30T13:50:14",
+ "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
+  "@C7H": {
+   "price": 4.4325,
+   "change": -0.025,
+   "time": null
+  },
   "@C7Z": {
-   "price": 4.825,
-   "change": 0.065,
-   "time": "2026-12-30T13:43:58"
+   "price": 4.8,
+   "change": -0.025,
+   "time": null
   },
   "@C8Z": {
-   "price": 4.94,
-   "change": 0.06,
-   "time": "2026-12-30T13:43:58"
+   "price": 4.925,
+   "change": -0.015,
+   "time": null
+  },
+  "@S7H": {
+   "price": 12.5825,
+   "change": -0.03,
+   "time": null
   },
   "@S7X": {
-   "price": 12.1,
-   "change": 0.0425,
-   "time": "2026-12-30T13:43:58"
+   "price": 12.0725,
+   "change": -0.0275,
+   "time": null
   },
   "@S8X": {
-   "price": 11.8,
-   "change": 0.04,
-   "time": "2026-12-30T13:43:58"
+   "price": 11.78,
+   "change": -0.02,
+   "time": null
   }
  },
  "dtn": {
@@ -117,25 +127,15 @@
    }
   ]
  },
- "futures_source": "agsist",
- "dtn_error": "all fetches failed; bids.json left unchanged. last error: https://flashgrains.com/index.cfm?show=11&mid=3: <urlopen error timed out>",
- "backup_notes": [
-  "board adm-hoopestonil: HTTP Error 404: Not Found",
-  "board nexus-denisonia: priced 23:43:53.131575 ago",
-  "board chsherman-glenwood: priced 4:43:37.452722 ago",
-  "board farmerscooperative-mccooljunction: priced 4:33:57.794117 ago",
-  "board premiercooperative1-dewey: priced 4:33:58.141806 ago",
-  "yahoo ZCZ27.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZCZ28.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZSX27.CBT: HTTP Error 429: Too Many Requests",
-  "yahoo ZSX28.CBT: HTTP Error 429: Too Many Requests"
- ],
  "futures_sources": {
-  "@C7Z": "agsist",
-  "@C8Z": "agsist",
-  "@S7X": "agsist",
-  "@S8X": "agsist"
+  "@C7H": "dtn",
+  "@C7Z": "dtn",
+  "@C8Z": "dtn",
+  "@S7H": "dtn",
+  "@S7X": "dtn",
+  "@S8X": "dtn"
  },
+ "futures_source": "dtn",
  "dtn_futures": {
   "@C7Z": {
    "price": 4.8,
