@@ -1,10 +1,10 @@
 {
- "checked": "2026-12-31T21:50:25Z",
+ "checked": "2026-12-31T22:00:14Z",
  "updated": "2026-12-31T20:26:44Z",
- "source": "https://www.flashgrains.com/index.cfm",
- "quote_time": "2026-12-31T15:50:00",
- "quote_time_source": "dtn_as_of",
- "dtn_as_of": "12/31/26 03:50PM CST",
+ "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
+ "quote_time": "2026-12-31T16:00:14",
+ "quote_time_source": "run",
+ "dtn_as_of": null,
  "futures": {
   "@C7H": {
    "price": 4.42,
