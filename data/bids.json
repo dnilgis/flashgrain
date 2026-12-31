@@ -1,8 +1,8 @@
 {
- "checked": "2026-12-31T22:10:38Z",
- "updated": "2026-12-31T20:26:44Z",
+ "checked": "2026-12-31T22:20:11Z",
+ "updated": "2026-12-31T22:20:11Z",
  "source": "https://www.flashgrains.com/index.cfm?show=11&mid=3",
- "quote_time": "2026-12-31T16:10:38",
+ "quote_time": "2026-12-31T16:20:11",
  "quote_time_source": "run",
  "dtn_as_of": null,
  "futures": {
@@ -40,7 +40,7 @@
  "dtn": {
   "granton": [
    {
-    "label": "Dec",
+    "label": "Jan",
     "commodity": "Corn",
     "symbol": "@C7H",
     "cash": 3.77,
@@ -61,7 +61,7 @@
     "basis": -0.7
    },
    {
-    "label": "Dec",
+    "label": "Jan",
     "commodity": "Soybeans",
     "symbol": "@S7H",
     "cash": 11.9,
@@ -84,7 +84,7 @@
   ],
   "thorp": [
    {
-    "label": "Dec",
+    "label": "Jan",
     "commodity": "Corn",
     "symbol": "@C7H",
     "cash": 3.77,
@@ -105,7 +105,7 @@
     "basis": -0.7
    },
    {
-    "label": "Dec",
+    "label": "Jan",
     "commodity": "Soybeans",
     "symbol": "@S7H",
     "cash": 11.9,
