@@ -1,7 +1,7 @@
 {
  "schema": "emmert-cash-bids/2",
- "generated": "2027-01-02T16:00:17.928Z",
- "observed": "2027-01-02T16:00:13Z",
+ "generated": "2027-01-02T16:06:35.306Z",
+ "observed": "2027-01-02T16:06:32Z",
  "pricedAt": "2027-01-01T06:20:12Z",
  "status": "ok",
  "terms": {
